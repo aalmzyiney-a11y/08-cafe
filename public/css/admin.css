@@ -1,0 +1,22 @@
+
+/* تنسيقات لوحة الإدارة بنفس لوحة هوية الموقع */
+*{box-sizing:border-box}body{margin:0;font-family:Cairo,system-ui,sans-serif;background:#F5E7D4;color:#2B1812}
+a{color:#542D20}button{font-family:inherit;cursor:pointer}:focus-visible{outline:3px solid #87442D;outline-offset:2px}
+.admin-top{display:flex;gap:1rem;align-items:center;flex-wrap:wrap;background:#2B1812;color:#F5E7D4;padding:.7rem 1rem}
+.admin-top a{color:#F5E7D4;text-decoration:none;font-weight:800}.admin-top nav{display:flex;gap:.9rem;flex-wrap:wrap;flex:1}
+.admin-brand{font-size:1.15rem}.brand-08{border:3px solid #E9D1AE;border-radius:12px;padding:0 .35rem;font-weight:900}
+.admin-top button{background:#87442D;color:#fff;border:0;border-radius:999px;padding:.45rem 1rem;font-weight:800}
+.admin-main{max-width:1100px;margin:auto;padding:1.4rem 1rem 3rem}
+.flash{background:#E9D1AE;border:2px solid #87442D;border-radius:14px;padding:.8rem 1rem;font-weight:900}
+.errors{background:#FFFDF8;border:2px solid #87442D;border-radius:14px;padding:.6rem 1rem}
+table{width:100%;border-collapse:collapse;background:#FFFDF8;border-radius:16px;overflow:hidden}
+th,td{padding:.65rem .8rem;border-bottom:1px solid #E9D1AE;text-align:right}th{background:#542D20;color:#F5E7D4}
+.btn{display:inline-block;background:#542D20;color:#FFFDF8;border:0;border-radius:999px;padding:.55rem 1.2rem;font-weight:900;text-decoration:none}
+.btn.light{background:#E9D1AE;color:#542D20}.btn.danger{background:#87442D}
+form.card{background:#FFFDF8;border-radius:18px;padding:1.2rem;display:grid;gap:.9rem;max-width:720px}
+label{font-weight:900;display:grid;gap:.35rem}input,select,textarea{font-family:inherit;padding:.65rem .8rem;border:2px solid #E9D1AE;border-radius:12px;background:#fff;width:100%}
+.check{display:flex;gap:.5rem;align-items:center}.check input{width:auto}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:1rem}
+.stat{background:#FFFDF8;border:2px solid #E9D1AE;border-radius:18px;padding:1.2rem;text-align:center}.stat b{font-size:2rem;display:block;color:#542D20}
+.login-wrap{min-height:100vh;display:grid;place-items:center;padding:1rem}.login-wrap form{width:min(92vw,420px)}
+.variant-row{display:grid;grid-template-columns:1fr 1fr auto;gap:.6rem;align-items:end}
